@@ -83,7 +83,6 @@ export function PdfFactViewer({ url }: { url: string }) {
       cancelled = true
       container.replaceChildren()
       void loadingTask?.destroy()
-      void pdfDocument?.destroy()
     }
   }, [url, pdfWorkerUrl])
 
